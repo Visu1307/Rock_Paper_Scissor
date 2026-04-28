@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Rock Paper Scissor</h1>
+        <div class="choices">
+            <div class="choice" id="rock">
+                <img src="img/icons8-rock-100.png" alt="">
+            </div>
+            <div class="choice" id="paper">
+                <img src="img/icons8-paper-100.png" alt="">
+            </div>
+            <div class="choice" id="scissor">
+                <img src="img/icons8-scissor-100.png" alt="">
+            </div>
+        </div>
+        <div class="score-board">
+            <div>
+                <div class="user">
+                    <p>You</p>
+                </div>
+                <div class="score">
+                    <p id="user">0</p>
+                </div>
+            </div>
+            <div>
+                <div class="user">
+                    <p>CPU</p>
+                </div>
+                <div class="score">
+                    <p id="computer">0</p>
+                </div>
+            </div>
+        </div>
+        <div class="msg-container">
+            <span>You Selected : </span><span id="userChoice">none</span><br>
+            <span>CPU Selected : </span><span id="cpuChoice">none</span>
+            <p id="msg">Play Your Move</p>
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>

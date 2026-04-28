@@ -1,0 +1,50 @@
+body{
+    background-color: black;
+}
+
+.container{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    color: yellow;
+}
+
+.choices{
+    display: flex;
+    justify-content: center;
+    column-gap: 30px;
+}
+
+.choice{
+    background-color: yellow;
+    border-radius: 100%;
+    padding: 30px;
+}
+
+.choice:hover{
+    opacity: 0.5;
+    cursor: pointer;
+}
+
+.score-board{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    font-size: larger;
+    background-color: yellow;
+    color : black;
+    margin: 30px 400px 0 400px;
+    border-radius: 50px;
+}
+
+.user{
+    font-size: larger;
+}
+
+.score{
+    font-size: larger;
+    font-weight: bolder;
+}
+
+.msg-container{
+    margin-top: 30px;
+    font-size: xx-large;
+}
